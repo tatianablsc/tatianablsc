@@ -6,10 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Cze%C5%9B%C4%87!+Bonjour!+Hi!;Computer+science+student+%40+ECE+Paris;Looking+for+a+4-6+month+internship" alt="Typing SVG"/>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tatianablsc&color=ff69b4&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views"/>
-</p>
-
 ---
 
 ## Tech stack
